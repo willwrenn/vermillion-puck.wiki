@@ -1,4 +1,4 @@
-# Vermillion-Puck — SkyWatch
+# Vermillion-Puck - SkyWatch
 
 Real-Time ADS-B Aircraft Surveillance and Collision Detection System
 
